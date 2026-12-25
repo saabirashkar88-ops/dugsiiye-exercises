@@ -1,5 +1,5 @@
 
-import UserCard from './userCard';
+import UserCard from './serCard';
 
 function App() {
   return (
